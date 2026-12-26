@@ -1,0 +1,19 @@
+{
+  "name": "ENlighten me!",
+  "short_name": "ENlighten me!",
+  "description": "Osobní studio pro angličtinu A2 – gramatika, slovíčka, výslovnost a bilingvní poslech do auta.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11161f",
+  "theme_color": "#0f766e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
